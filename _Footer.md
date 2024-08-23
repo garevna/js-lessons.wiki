@@ -2,11 +2,17 @@
 
 [**start**](https://garevna.github.io/js-lessons)
 
-### Description
+## Description
+
+### images
 
 **`![](illustrations/dog.png)`** - the image file images/lessons/dog.png
 
 **`![](images/car.gif)`** - the image file images/car.gif
+
+____________________________________________________
+
+### icons
 
 **`![](icons/octocat.png)`** - the image file icons/octocat.png
 
@@ -26,7 +32,7 @@
 
 _____________________________________
 
-#### Slogans
+### Slogans
 
 `☼☼☼ In JS, functions rule, not classes ☼☼☼.`
 
@@ -42,9 +48,9 @@ ________________________
 ```
 _________________________
 
-#### Refs
+### Links
 
-##### Internal
+#### Internal
 
 `[►►►Принцип работы►►►](page/Array-iteration-methods-theory.md)`
 
