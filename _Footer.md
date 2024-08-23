@@ -34,9 +34,9 @@ _____________________________________
 
 ### Slogans
 
-`☼☼☼ In JS, functions rule, not classes ☼☼☼.`
+`☼☼☼ Don't make the console blush for you ☼☼☼.`
 
-[](https://garevna.github.io/js-samples/images/slogan.png)
+![](https://garevna.github.io/js-samples/pictures/slogan.png)
 
 ________________________
 
@@ -46,6 +46,8 @@ ________________________
 
 →→→ [].reduce(Math.pow) | TypeError, null, NaN, 0 | TypeError →→→
 ```
+
+![](https://garevna.github.io/js-samples/pictures/tests.png)
 _________________________
 
 ### Links
